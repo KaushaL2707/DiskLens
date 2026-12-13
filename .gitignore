@@ -1,0 +1,8 @@
+/target/
+/packaging/Output/
+*.res
+*.pdb
+*.exe
+*.log
+.vs/
+.idea/
